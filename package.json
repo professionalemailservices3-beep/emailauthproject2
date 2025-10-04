@@ -1,0 +1,26 @@
+{
+  "name": "moosend-checker",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Static build complete'",
+    "start": "vercel dev",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "email",
+    "authentication",
+    "dns",
+    "spf",
+    "dkim",
+    "dmarc"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "Email Authentication Checker - Check domain email authentication status and generate DNS records for Moosend integration",
+  "dependencies": {},
+  "devDependencies": {
+    "vercel": "^32.0.0"
+  }
+}
